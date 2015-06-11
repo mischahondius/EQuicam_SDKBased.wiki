@@ -9,5 +9,9 @@
 
 #Woensdag 10 juni 2015#
 - Proberen video's afspelen werkende te krijgen (onclickllistener)
+- Is gelukt, video's zijn fullscreen terug te kijken in landscape en portrait
+
+#Donderdag 11 juni 2015#
+- Tabjes maken 
 
 
