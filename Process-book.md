@@ -12,6 +12,17 @@
 - Is gelukt, video's zijn fullscreen terug te kijken in landscape en portrait
 
 #Donderdag 11 juni 2015#
-- Tabjes maken 
+- Tabjes maken (niet gelukt, opgegeven)
+
+#Vrijdag 12 juni 2015#
+- Duration toegevoegd
+
+#Maandag 15 juni 2015#
+- Hamburger drawer toegevoegd
+ 
+#Dinsdag 16 juni 2015#
+- Editcamera toe aan het voegen
+
+
 
 
