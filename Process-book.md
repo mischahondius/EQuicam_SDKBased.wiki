@@ -22,6 +22,10 @@
  
 #Dinsdag 16 juni 2015#
 - Editcamera toe aan het voegen
+- Gelukt! Andere camera's zijn te bekijken en op te nemem
+
+#Woensdag 17 juni 2015#
+- ziek zwak en misselijk
 
 
 
