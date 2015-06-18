@@ -26,6 +26,10 @@
 
 #Woensdag 17 juni 2015#
 - ziek zwak en misselijk
+- Progressbar toegevoegd
+
+#Donderdag 18 juni 2015#
+- 
 
 
 
