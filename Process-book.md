@@ -29,7 +29,8 @@
 - Progressbar toegevoegd
 
 #Donderdag 18 juni 2015#
-- 
+- Peer review Kees
+- Thumbnailhandler beginnetje
 
 
 
