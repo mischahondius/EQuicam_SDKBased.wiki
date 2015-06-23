@@ -31,6 +31,17 @@
 #Donderdag 18 juni 2015#
 - Peer review Kees
 - Thumbnailhandler beginnetje
+- Video's als class, code netter gemaakt
+
+#Vrijdag 19 juni 2015#
+- Presentatie
+
+#Dinsdag 23 juni 2015#
+- Dialog met progressbar voor laden clips view toevoegen
+- Code opschonen
+
+
+
 
 
 
