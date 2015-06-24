@@ -40,6 +40,9 @@
 - Dialog met progressbar voor laden clips view toevoegen
 - Code opschonen
 
+#Woensdag 24 juni 2015#
+- Sharedprefs voor camera url
+- Verslag
 
 
 
