@@ -41,8 +41,19 @@
 - Code opschonen
 
 #Woensdag 24 juni 2015#
-- Sharedprefs voor camera url
+- Sharedprefs voor camera url, laatste url blijft staan
+- Cornercases weggewerkt: opname en dan weg uit app, opname en dan naar clips
+- Clips view beperkt tot 10 momenteel om geheugen te besparen
+- Progressdialoog wacht echt op signaal dat de clipscache klaar is met laden
+
+#Donderdag 25 juni 2015#
+- cornercase weggewerkt: weg tijdens opname, terug en dan niet meer 2x hoeven klikken op rec button
+- Code opgeschoond, functies hernoemd
+- Dingen private gemaakt die niet public hoefden te zijn
 - Verslag
+- Final App gepost
+
+
 
 
 
